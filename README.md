@@ -235,7 +235,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `currency` | string |  |
 | `in_stock` | boolean |  |
 | `language` | string |  |
-| `store_id` | object |  |
+| `store_id` | null |  |
 | `categories[]` | object[] |  |
 | `categories[].id` | string |  |
 | `categories[].name` | string |  |
