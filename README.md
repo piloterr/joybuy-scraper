@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Joybuy Product API](#joybuy-product-api) | `/v2/joybuy/product` | 1 | Extract one Joybuy product from its URL or SKU |
-| [Joybuy Search API](#joybuy-search-api) | `/v2/joybuy/search` | 1 | Search Joybuy product cards from a keyword or a search URL. Returns the SKU, URL, price, currency, brand, stock, rating and pagination. |
+| [Joybuy Product API](#joybuy-product-api) | `/v2/joybuy/product` | 200 | Extract one Joybuy product from its URL or SKU |
+| [Joybuy Search API](#joybuy-search-api) | `/v2/joybuy/search` | 200 | Search Joybuy product cards from a keyword or a search URL. Returns the SKU, URL, price, currency, brand, stock, rating and pagination. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Extract one Joybuy product from its URL or SKU: price, currency, stock, images, GTIN, categories, specifications and delivery.
 
-`GET | POST https://api.piloterr.com/v2/joybuy/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/joybuy/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -245,7 +245,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Joybuy product cards from a keyword or a search URL. Returns the SKU, URL, price, currency, brand, stock, rating and pagination.
 
-`GET | POST https://api.piloterr.com/v2/joybuy/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/joybuy/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -455,7 +455,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/joybuy/product` **1**, `/v2/joybuy/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/joybuy/product` **200**, `/v2/joybuy/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Joybuy API return?
 
